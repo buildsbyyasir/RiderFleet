@@ -2,7 +2,7 @@
 
 A delivery operations platform for rider assignment, delivery status, proof of delivery, zones, events, and cash-on-delivery reconciliation.
 
-**Status:** Functional portfolio MVP scaffold with tenant-scoped records, account registration/login, configurable workflow transitions, related records, activity history, dashboard metrics, and responsive web UI. It is not represented as a hardened enterprise production service.
+**Status:** Functional MVP with tenant-scoped records, account registration/login, configurable workflow transitions, related records, activity history, dashboard metrics, and responsive web UI. It is not represented as a hardened enterprise production service.
 
 ## Product scope
 
